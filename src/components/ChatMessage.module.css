@@ -1,0 +1,25 @@
+.messageConUser {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-left: 18rem;
+}
+
+.messageConRobot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-right: 18rem;
+}
+
+.image {
+    width: 40px;
+}
+
+.para {
+    padding: 10px 25px;
+    background-color: rgb(239, 237, 233);
+    border-radius: 4px;
+}
